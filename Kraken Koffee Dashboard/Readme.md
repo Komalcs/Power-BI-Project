@@ -1,7 +1,3 @@
-from pathlib import Path
-import pypandoc
-
-readme = r"""# Kraken Koffee Sales Dashboard – 2023 Half-Time Review
 
 ## Project Overview
 
